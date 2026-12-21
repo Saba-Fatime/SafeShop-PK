@@ -1,0 +1,6 @@
+seller,age_months,cod_available,comments_on,Bad_comments,bad_comments,risk_score,risk_status,reason
+QuickDeals,0.5,False,,,dhoka diya tha,25,High Risk (Be careful),"['Page bohat naya hai (-10)', 'Sirf advance payment ka zikar (-10)', 'comments open hai (+10)', 'comments main scam/dhoka/block ka zikar (-15)']"
+AdvanceOnlyPK,2.0,False,True,,page block kar diya,35,High Risk (Be careful),"['Sirf advance payment ka zikar (-10)', 'comments open hai (+10)', 'comments main scam/dhoka/block ka zikar (-15)']"
+LahoreTrends,3.0,True,False,,scam nae hai,55,Medium Risk (Verify first),"['COD available hai (+15)', 'comments band hai (-10)']"
+StylePK,8.0,True,True,koi dhoka nai tha,,90,Low Risk (Better signals),"['Page kaafi purana hai (+15)', 'COD available hai (+15)', 'comments open hai (+10)']"
+FlashCart,14.0,True,True,,scam nae hai,90,Low Risk (Better signals),"['Page kaafi purana hai (+15)', 'COD available hai (+15)', 'comments open hai (+10)']"
